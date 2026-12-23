@@ -71,7 +71,8 @@ conjunto estiver completo.
 
 ## O que vale para todas
 
-- **Zero dependências:** cada pacote depende só da base comum `@capibr/core`.
+- **Zero dependências de terceiros:** cada pacote usa só a base comum `@capibr/core` e, quando
+  precisa, outro pacote `@capibr`.
 - **Mesma API em toda linguagem:** `validate`, `isValid`, `format`, `strip` e `generate`, com os
   mesmos códigos de motivo.
 - **Mesmos casos de teste:** toda linguagem roda os casos do [spec](https://github.com/capibr/spec)
