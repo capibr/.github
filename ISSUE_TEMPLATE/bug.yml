@@ -1,0 +1,32 @@
+name: Bug
+description: A package gives a wrong result or fails.
+labels: [bug]
+body:
+    - type: input
+      id: package
+      attributes:
+          label: Package and version
+          placeholder: '@safeaccess/identum 0.3.1'
+      validations:
+          required: true
+    - type: dropdown
+      id: language
+      attributes:
+          label: Language
+          options: [TypeScript / JavaScript, PHP, Other]
+      validations:
+          required: true
+    - type: textarea
+      id: input
+      attributes:
+          label: Input and code
+          description: The smallest input and code that show the problem. Do not paste real personal documents; use a generated one.
+          render: text
+      validations:
+          required: true
+    - type: textarea
+      id: expected
+      attributes:
+          label: What you expected and what you got
+      validations:
+          required: true

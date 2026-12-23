@@ -1,0 +1,27 @@
+name: New document or rule change
+description: Support a new official document, or follow a change in a government rule.
+labels: [spec]
+body:
+    - type: input
+      id: document
+      attributes:
+          label: Document
+          placeholder: CNPJ alfanumérico, IE de MT, chave de acesso da NF-e...
+      validations:
+          required: true
+    - type: input
+      id: source
+      attributes:
+          label: Official source
+          description: Link to the norm, technical note or government page that defines the rule.
+      validations:
+          required: true
+    - type: input
+      id: effective
+      attributes:
+          label: Date the rule takes effect, if any
+    - type: textarea
+      id: cases
+      attributes:
+          label: Example inputs
+          description: Valid and invalid examples, with the expected result. Use public or generated values only.

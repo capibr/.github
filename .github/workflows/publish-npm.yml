@@ -1,0 +1,59 @@
+# Reusable publish of one npm package with trusted publishing (OIDC): no NPM_TOKEN is stored,
+# and npm records provenance that ties the version to this workflow run.
+# Each package needs a trusted publisher set on npmjs.com (package settings) that names the
+# calling repo and the caller's workflow file. The caller must grant `id-token: write`.
+#
+# Caller example, after release-please reports a release:
+#   publish-cpf:
+#     needs: release-please
+#     if: needs.release-please.outputs['packages/js/cpf--release_created'] == 'true'
+#     permissions: { contents: read, id-token: write }
+#     uses: capibr/.github/.github/workflows/publish-npm.yml@main
+#     with:
+#       package-dir: packages/js/cpf
+#       ref: ${{ needs.release-please.outputs['packages/js/cpf--tag_name'] }}
+name: Publish to npm (reusable)
+
+on:
+    workflow_call:
+        inputs:
+            package-dir:
+                required: true
+                type: string
+            ref:
+                description: The release tag to publish from.
+                required: true
+                type: string
+
+permissions:
+    contents: read
+    id-token: write
+
+jobs:
+    publish:
+        name: Publish ${{ inputs.package-dir }}
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: ${{ inputs.package-dir }}
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  ref: ${{ inputs.ref }}
+                  persist-credentials: false
+
+            # Trusted publishing needs npm 11.5.1 or later; Node 24 ships with it.
+            - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+              with:
+                  node-version: '24'
+                  registry-url: 'https://registry.npmjs.org'
+
+            - name: Install dependencies
+              working-directory: .
+              run: npm ci --ignore-scripts
+
+            - name: Build
+              run: npm run build
+
+            - name: Publish
+              run: npm publish --access public --provenance

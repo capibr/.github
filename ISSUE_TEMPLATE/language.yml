@@ -1,0 +1,18 @@
+name: New language
+description: Ask for Capibr packages in another language.
+labels: [language]
+body:
+    - type: dropdown
+      id: language
+      attributes:
+          label: Language
+          options: [Python, Java, C#, Dart, Go, Rust, Other]
+      validations:
+          required: true
+    - type: textarea
+      id: use
+      attributes:
+          label: What you would use it for
+          description: Which packages, in what kind of project. This is what decides the order.
+      validations:
+          required: true
