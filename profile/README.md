@@ -1,33 +1,28 @@
-<div align="center">
-
-<a href="https://capibr.github.io"><img src="https://raw.githubusercontent.com/capibr/.github/main/assets/brand/logo.svg" width="140" alt="Capi, a capivara da Capibr"></a>
-
-<h1>Capibr</h1>
-
-<p><strong>Ferramentas abertas para o que só existe no Brasil.</strong></p>
-
-<p>
-Validar, formatar e gerar CPF, CNPJ alfanumérico, IE dos 27 estados, PIX, boleto, CEP e muito
-mais. Bibliotecas sem dependências, com a mesma API em TypeScript, PHP, Python e Java, além de uma
-linha de comando e um plugin do Faker.
+<p align="center">
+  <a href="https://capibr.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capibr/.github/main/assets/brand/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/capibr/.github/main/assets/brand/wordmark.svg" width="380" alt="Capibr"></picture></a>
 </p>
 
-<p>
-<a href="https://capibr.github.io"><img alt="Site" src="https://img.shields.io/badge/site-capibr.github.io-1F9D55?style=flat-square"></a>
-<a href="https://capibr.github.io/ferramentas/"><img alt="Ferramentas online" src="https://img.shields.io/badge/ferramentas-online-15402A?style=flat-square"></a>
-<a href="https://capibr.github.io/bibliotecas/"><img alt="Status: pré-lançamento" src="https://img.shields.io/badge/status-pr%C3%A9--lan%C3%A7amento-B0733F?style=flat-square"></a>
-<a href="https://opensource.org/license/mit"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-0E2A1B?style=flat-square"></a>
+<p align="center">
+  <strong>Ferramentas abertas para o que só existe no Brasil.</strong><br>
+  CPF, CNPJ alfanumérico, IE dos 27 estados, PIX, boleto, CEP e muito mais, com a mesma API em TypeScript, PHP, Python e Java, além de uma linha de comando e um plugin do Faker.
 </p>
 
-<p>
-<a href="https://capibr.github.io/guia/comecar">Começar</a> ·
-<a href="https://capibr.github.io/bibliotecas/">Bibliotecas</a> ·
-<a href="https://capibr.github.io/ferramentas/">Ferramentas</a> ·
-<a href="https://capibr.github.io/spec">Spec</a> ·
-<a href="https://capibr.github.io/sobre">Sobre</a>
+<p align="center">
+  <a href="https://capibr.github.io"><img src="https://img.shields.io/badge/site-capibr.github.io-1F9D55?style=flat-square" alt="Site"></a>
+  <a href="https://capibr.github.io/ferramentas/"><img src="https://img.shields.io/badge/ferramentas-online-15402A?style=flat-square" alt="Ferramentas online"></a>
+  <a href="https://capibr.github.io/bibliotecas/"><img src="https://img.shields.io/badge/status-pr%C3%A9--lan%C3%A7amento-B0733F?style=flat-square" alt="Status: pré-lançamento"></a>
+  <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-0E2A1B?style=flat-square" alt="Licença MIT"></a>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://capibr.github.io/guia/comecar"><b>Começar</b></a> ·
+  <a href="https://capibr.github.io/bibliotecas/">Bibliotecas</a> ·
+  <a href="https://capibr.github.io/ferramentas/">Ferramentas online</a> ·
+  <a href="https://capibr.github.io/spec">Spec</a> ·
+  <a href="https://capibr.github.io/sobre">Sobre</a>
+</p>
+
+<br>
 
 ## Por que existe
 
@@ -124,4 +119,9 @@ biblioteca ou leia o [guia de contribuição](https://github.com/capibr/br/blob/
 Falhas de segurança vão por um canal privado: veja a
 [política de segurança](https://github.com/capibr/br/blob/main/SECURITY.md).
 
-<p align="center"><sub>Feito no Brasil, com a Capi de óculos escuros cuidando de tudo.</sub></p>
+<br>
+
+<p align="center">
+  <a href="https://capibr.github.io"><img src="https://raw.githubusercontent.com/capibr/.github/main/assets/brand/logo.svg" width="56" alt="Capi, a capivara da Capibr"></a><br>
+  <sub>Feito no Brasil, com a Capi de óculos escuros cuidando de tudo.</sub>
+</p>
