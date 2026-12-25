@@ -72,21 +72,21 @@ capibr validar cpf 529.982.247-25   # 529.982.247-25: válido (UF ES-RJ)
 
 ## Bibliotecas
 
-São 25 pacotes, cada um em TypeScript (`@capibr/<nome>` no npm), PHP (`capibr/<nome>` no
-Packagist), Python (`capibr-<nome>` no PyPI) e Java (`io.github.capibr:capibr-<nome>` no Maven
-Central):
+São 29 pacotes (a base `core` e 28 de documentos, tabelas e utilidades), cada um em TypeScript
+(`@capibr/<nome>` no npm), PHP (`capibr/<nome>` no Packagist), Python (`capibr-<nome>` no PyPI) e
+Java (`io.github.capibr:capibr-<nome>` no Maven Central):
 
-| Família             | Prontas no código                                                              | A caminho |
-| ------------------- | ------------------------------------------------------------------------------ | --------- |
-| Cadastro e empresas | CPF, CNPJ (numérico e alfanumérico), IE dos 27 estados                         |           |
-| Documentos pessoais | RG e CIN, título de eleitor, certidão de nascimento, casamento e óbito         |           |
-| Veículos            | CNH, RENAVAM, placa (Mercosul e antiga)                                        |           |
-| Saúde e trabalho    | PIS/PASEP/NIT, CNS                                                             |           |
-| Pagamentos          | Chave PIX, Pix copia e cola, boleto, agência e conta, cartão (Luhn e bandeira) | Bancos    |
-| Fiscal              | Chave de acesso de NF-e, NFC-e, CT-e, MDF-e e outros                           | NCM, CFOP |
-| Endereço e contato  | CEP, telefone, DDD                                                             |           |
-| Datas e números     | Feriados, dias úteis, valores por extenso                                      |           |
-| Para testes         | Gerador de pessoas, empresas, veículos e cartões falsos e coerentes            |           |
+| Família             | Prontas no código                                                                                             |
+| ------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Cadastro e empresas | CPF, CNPJ (numérico e alfanumérico), IE dos 27 estados                                                        |
+| Documentos pessoais | RG e CIN, título de eleitor, certidão de nascimento, casamento e óbito                                        |
+| Veículos            | CNH, RENAVAM, placa (Mercosul e antiga)                                                                       |
+| Saúde e trabalho    | PIS/PASEP/NIT, CNS                                                                                            |
+| Pagamentos          | Chave PIX, Pix copia e cola, boleto, agência e conta, cartão (Luhn e bandeira), bancos (participantes do STR) |
+| Fiscal              | Chave de acesso de NF-e, NFC-e, CT-e, MDF-e e outros, NCM, CFOP                                               |
+| Endereço e contato  | CEP, telefone, DDD, estados e municípios do IBGE                                                              |
+| Datas e números     | Feriados, dias úteis, valores por extenso                                                                     |
+| Para testes         | Gerador de pessoas, empresas, veículos e cartões falsos e coerentes                                           |
 
 E duas ferramentas em volta deles: a linha de comando
 [`capibr`](https://capibr.github.io/bibliotecas/cli) (`@capibr/cli`, em JavaScript) e o
@@ -113,7 +113,7 @@ Maven Central sai quando o conjunto estiver completo. Enquanto isso, as
 
 | Repositório                                                        | O que tem                                                                    |
 | ------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| [br](https://github.com/capibr/br)                                 | Os 25 pacotes em TypeScript, PHP, Python e Java, a CLI e o plugin do Faker   |
+| [br](https://github.com/capibr/br)                                 | Os 29 pacotes em TypeScript, PHP, Python e Java, a CLI e o plugin do Faker   |
 | [spec](https://github.com/capibr/spec)                             | Os casos de teste que toda linguagem precisa passar                          |
 | [capibr.github.io](https://github.com/capibr/capibr.github.io)     | O site, com a documentação e as ferramentas online                           |
 | [safeaccess-identum](https://github.com/capibr/safeaccess-identum) | A biblioteca de documentos que deu origem à Capibr, já no npm e no Packagist |
