@@ -7,7 +7,7 @@ CONTRIBUTING.md adds the commands for its languages.
 
 - **A bug:** open an issue with the input, the result you got and the one you expected.
 - **A new document or a government rule change:** open a "New document or rule" issue with a
-  link to the official source. The cases go into [spec](https://github.com/capibr/spec) first.
+  link to the official source. The cases go into [spec](https://github.com/capibr/br/tree/main/spec) first.
 - **A new language:** open a "New language" issue; languages are added in the order explained
   in the roadmap, so a request with use cases helps.
 - **A question:** use Discussions, not issues.

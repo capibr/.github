@@ -7,7 +7,7 @@ Each rule names what enforces it; "(review)" means only review does.
 1. **Same behaviour in every language.** A behaviour change lands in every language of the
    package in the same pull request, and every language passes the spec's cases.
    Enforced by the parity job of each language's CI.
-2. **Spec first.** A new rule or a changed rule starts with new cases in `capibr/spec`.
+2. **Spec first.** A new rule or a changed rule starts with new cases in `spec/` of capibr/br.
    Cases are never deleted to make a package pass. (review)
 3. **Coverage 100%.** Lines, branches, functions and statements for JavaScript; `--min=100` for
    PHP. No threshold is lowered and no file is excluded to get green. Enforced by CI.
