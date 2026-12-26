@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-    - name: Question or idea
+    - name: Dúvida ou ideia
       url: https://github.com/orgs/capibr/discussions
-      about: Ask in Discussions; issues are for work that needs code.
-    - name: Security vulnerability
+      about: Pergunte nas Discussions; as issues são para trabalho que precisa de código.
+    - name: Vulnerabilidade de segurança
       url: https://github.com/capibr/.github/blob/main/SECURITY.md
-      about: Report privately. Never in a public issue.
+      about: Relate em privado. Nunca numa issue pública.

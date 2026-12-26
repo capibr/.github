@@ -1,28 +1,29 @@
-# Contributing to Capibr
+# Como contribuir com a Capibr
 
-Thanks for helping. These rules apply to every Capibr repository; a repository's own
-CONTRIBUTING.md adds the commands for its languages.
+Obrigado pela ajuda. Estas regras valem para todos os repositórios da Capibr; o CONTRIBUTING.md
+de cada repositório acrescenta os comandos das suas linguagens.
 
-## Before you start
+## Antes de começar
 
-- **A bug:** open an issue with the input, the result you got and the one you expected.
-- **A new document or a government rule change:** open a "New document or rule" issue with a
-  link to the official source. The cases go into [spec](https://github.com/capibr/br/tree/main/spec) first.
-- **A new language:** open a "New language" issue; languages are added in the order explained
-  in the roadmap, so a request with use cases helps.
-- **A question:** use Discussions, not issues.
+- **Um bug:** abra uma issue com a entrada, o resultado que você teve e o que esperava.
+- **Um documento novo ou uma regra do governo que mudou:** abra uma issue "Documento novo ou
+  mudança de regra" com o link da fonte oficial. Os casos entram primeiro no
+  [spec](https://github.com/capibr/br/tree/main/spec).
+- **Uma linguagem nova:** abra uma issue "Linguagem nova"; as linguagens entram na ordem que o
+  roteiro explica, então um pedido com casos de uso ajuda.
+- **Uma dúvida:** use as Discussions, não as issues.
 
-## The rules every pull request follows
+## As regras que todo pull request segue
 
-See [ENGINEERING.md](ENGINEERING.md) for the full list. In short:
+A lista completa está em [ENGINEERING.md](ENGINEERING.md). Em resumo:
 
-1. Every language gives the same answer for every case in the spec.
-2. Coverage stays at 100% of lines, and the mutation score does not drop.
-3. No production dependencies.
-4. The pull request title is a [Conventional Commit](https://www.conventionalcommits.org/):
-   merges are squash-only, so the title becomes the commit on `main`.
-5. Versions and changelogs come from release-please. Do not edit them by hand.
+1. Toda linguagem dá a mesma resposta em todos os casos do spec.
+2. A cobertura fica em 100%, e todos os mutantes continuam mortos.
+3. Nenhuma dependência de produção.
+4. O título do pull request é um [Conventional Commit](https://www.conventionalcommits.org/pt-br/):
+   o merge é só por squash, então o título vira o commit na `main`.
+5. Versões e changelogs saem do release-please. Não os edite à mão.
 
-## Security
+## Segurança
 
-Never report a vulnerability in a public issue. Follow [SECURITY.md](SECURITY.md).
+Nunca relate uma vulnerabilidade numa issue pública. Siga o [SECURITY.md](SECURITY.md).

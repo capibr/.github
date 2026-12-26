@@ -1,27 +1,27 @@
-name: New document or rule change
-description: Support a new official document, or follow a change in a government rule.
+name: Documento novo ou mudança de regra
+description: Suportar um documento oficial novo, ou acompanhar uma mudança numa regra do governo.
 labels: [spec]
 body:
     - type: input
       id: document
       attributes:
-          label: Document
+          label: Documento
           placeholder: CNPJ alfanumérico, IE de MT, chave de acesso da NF-e...
       validations:
           required: true
     - type: input
       id: source
       attributes:
-          label: Official source
-          description: Link to the norm, technical note or government page that defines the rule.
+          label: Fonte oficial
+          description: Link da norma, nota técnica ou página do governo que define a regra.
       validations:
           required: true
     - type: input
       id: effective
       attributes:
-          label: Date the rule takes effect, if any
+          label: Data em que a regra passa a valer, se houver
     - type: textarea
       id: cases
       attributes:
-          label: Example inputs
-          description: Valid and invalid examples, with the expected result. Use public or generated values only.
+          label: Exemplos de entrada
+          description: Exemplos válidos e inválidos, com o resultado esperado. Use só valores públicos ou gerados.

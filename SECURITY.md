@@ -1,36 +1,36 @@
-# Security policy
+# Política de segurança
 
-This policy covers every repository and package of the Capibr organization.
+Esta política cobre todos os repositórios e pacotes da organização Capibr.
 
-## Supported versions
+## Versões com suporte
 
-The latest minor of each package's current major gets security fixes. After a new major
-comes out, the previous major still gets security fixes for 12 months.
+A minor mais recente da major atual de cada pacote recebe correções de segurança. Quando sai
+uma major nova, a anterior continua recebendo correções de segurança por 12 meses.
 
-## Reporting a vulnerability
+## Como relatar uma vulnerabilidade
 
-Report privately through GitHub: open the repository's **Security** tab and choose
-**Report a vulnerability**. Do not open a public issue.
+Relate em privado pelo GitHub: abra a aba **Security** do repositório e escolha **Report a
+vulnerability**. Não abra uma issue pública.
 
-Please include what is affected (package, language and version), how to reproduce it and
-what an attacker could do with it.
+Diga o que é afetado (pacote, linguagem e versão), como reproduzir e o que um atacante
+conseguiria fazer com isso.
 
-## What to expect
+## O que esperar
 
-- A first answer within **3 days**.
-- For a confirmed vulnerability, a fixed release within **7 days**, published with an advisory
-  and a CVE when one applies.
-- Coordinated disclosure: please keep the details private until the fix is released.
+- Uma primeira resposta em até **3 dias**.
+- Para uma vulnerabilidade confirmada, uma versão corrigida em até **7 dias**, publicada com um
+  aviso de segurança e um CVE quando couber.
+- Divulgação coordenada: mantenha os detalhes em privado até a correção sair.
 
-## In scope
+## Dentro do escopo
 
-- Code execution, injection or path traversal while parsing or reading data.
-- Denial of service: input that makes a parser use excessive time or memory, or crash.
-- A validator that accepts a document it should reject in a way that matters for security
-  (for example, a crafted input that bypasses a check digit).
-- Data exposure, including values that a redaction function should have hidden.
+- Execução de código, injeção ou path traversal ao interpretar ou ler dados.
+- Negação de serviço: uma entrada que faz um parser gastar tempo ou memória demais, ou quebrar.
+- Um validador que aceita um documento que deveria rejeitar de um jeito que importa para a
+  segurança (por exemplo, uma entrada montada que passa por um dígito verificador).
+- Exposição de dados, incluindo valores que uma função de mascaramento deveria esconder.
 
-## Out of scope
+## Fora do escopo
 
-- Wrong results with no security impact: open a normal issue.
-- Vulnerabilities only in development dependencies.
+- Resultados errados sem impacto de segurança: abra uma issue comum.
+- Vulnerabilidades só em dependências de desenvolvimento.

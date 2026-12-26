@@ -1,11 +1,11 @@
-## What changes
+## O que muda
 
-<!-- Before: ... After: ... -->
+<!-- Antes: ... Depois: ... -->
 
 ## Checklist
 
-- [ ] Every language of the package changed together, and parity passes.
-- [ ] New or changed rules have cases in the spec folder of capibr/br.
-- [ ] Coverage is still 100% and the mutation score did not drop.
-- [ ] No production dependency added.
-- [ ] The title is a Conventional Commit.
+- [ ] Todas as linguagens do pacote mudaram juntas, e a paridade passa.
+- [ ] Regras novas ou alteradas têm casos na pasta spec do capibr/br.
+- [ ] A cobertura continua em 100% e todos os mutantes continuam mortos.
+- [ ] Nenhuma dependência de produção nova.
+- [ ] O título é um Conventional Commit.

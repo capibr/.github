@@ -1,32 +1,32 @@
 name: Bug
-description: A package gives a wrong result or fails.
+description: Um pacote dá um resultado errado ou falha.
 labels: [bug]
 body:
     - type: input
       id: package
       attributes:
-          label: Package and version
+          label: Pacote e versão
           placeholder: '@capibr/cpf 0.1.0'
       validations:
           required: true
     - type: dropdown
       id: language
       attributes:
-          label: Language
-          options: [TypeScript / JavaScript, PHP, Python, Java, Other]
+          label: Linguagem
+          options: [TypeScript / JavaScript, PHP, Python, Java, Outra]
       validations:
           required: true
     - type: textarea
       id: input
       attributes:
-          label: Input and code
-          description: The smallest input and code that show the problem. Do not paste real personal documents; use a generated one.
+          label: Entrada e código
+          description: A menor entrada e o menor código que mostram o problema. Não cole documentos pessoais reais; use um gerado.
           render: text
       validations:
           required: true
     - type: textarea
       id: expected
       attributes:
-          label: What you expected and what you got
+          label: O que você esperava e o que recebeu
       validations:
           required: true
