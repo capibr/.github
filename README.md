@@ -1,18 +1,14 @@
 # capibr/.github
 
-Shared files for the Capibr organization: the organization profile, the default community
-files (CONTRIBUTING, SECURITY, issue and pull request templates) and the reusable workflows every
-repository calls.
+Arquivos compartilhados da organização Capibr: o perfil da organização, os arquivos de comunidade
+padrão (CONTRIBUTING, SECURITY, modelos de issue e de pull request) e os workflows reutilizáveis.
 
-| Path                                | What it is                                                  |
-| ----------------------------------- | ----------------------------------------------------------- |
-| `profile/README.md`                 | The page shown at github.com/capibr                         |
-| `ENGINEERING.md`                    | The engineering rules, written once for every repo          |
-| `.github/workflows/js-ci.yml`       | Reusable CI for one JS/TS package                           |
-| `.github/workflows/php-ci.yml`      | Reusable CI for one PHP package                             |
-| `.github/workflows/commitlint.yml`  | Reusable PR title check                                     |
-| `.github/workflows/format.yml`      | Reusable Prettier check                                     |
-| `.github/workflows/publish-npm.yml` | Reusable npm publish with trusted publishing and provenance |
-
-Status: draft prepared on 23 December 2026, before the first push. The
-organization is github.com/capibr.
+| Caminho                             | O que é                                                               |
+| ----------------------------------- | --------------------------------------------------------------------- |
+| `profile/README.md`                 | A página que aparece em github.com/capibr                             |
+| `ENGINEERING.md`                    | As regras de engenharia, escritas uma vez para todo repositório       |
+| `.github/workflows/js-ci.yml`       | CI reutilizável para um pacote JS/TS                                  |
+| `.github/workflows/php-ci.yml`      | CI reutilizável para um pacote PHP                                    |
+| `.github/workflows/commitlint.yml`  | Conferência reutilizável do título do pull request                    |
+| `.github/workflows/format.yml`      | Conferência reutilizável do Prettier                                  |
+| `.github/workflows/publish-npm.yml` | Publicação reutilizável no npm, com trusted publishing e proveniência |
