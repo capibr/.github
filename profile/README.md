@@ -109,7 +109,7 @@ Maven Central sai quando o conjunto estiver completo. Enquanto isso, as
 | Repositório                                                    | O que tem                                                                  |
 | -------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | [br](https://github.com/capibr/br)                             | Os 29 pacotes em TypeScript, PHP, Python e Java, a CLI e o plugin do Faker |
-| [spec](https://github.com/capibr/spec)                         | Os casos de teste que toda linguagem precisa passar                        |
+| [br/spec](https://github.com/capibr/br/tree/main/spec)         | Os casos de teste que toda linguagem precisa passar                        |
 | [capibr.github.io](https://github.com/capibr/capibr.github.io) | O site, com a documentação e as ferramentas online                         |
 
 ## Contribuir
