@@ -10,7 +10,10 @@
 <p align="center">
   <a href="https://capibr.github.io"><img src="https://img.shields.io/badge/site-capibr.github.io-1F9D55?style=flat-square" alt="Site"></a>
   <a href="https://capibr.github.io/ferramentas/"><img src="https://img.shields.io/badge/ferramentas-online-15402A?style=flat-square" alt="Ferramentas online"></a>
-  <a href="https://capibr.github.io/bibliotecas/"><img src="https://img.shields.io/badge/status-pr%C3%A9--lan%C3%A7amento-B0733F?style=flat-square" alt="Status: pré-lançamento"></a>
+  <a href="https://www.npmjs.com/org/capibr"><img src="https://img.shields.io/badge/npm-%40capibr-CB3837?style=flat-square&logo=npm" alt="npm @capibr"></a>
+  <a href="https://packagist.org/packages/capibr/"><img src="https://img.shields.io/badge/packagist-capibr-F28D1A?style=flat-square&logo=packagist&logoColor=white" alt="Packagist capibr"></a>
+  <a href="https://pypi.org/search/?q=capibr"><img src="https://img.shields.io/badge/pypi-capibr--*-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPI capibr-*"></a>
+  <a href="https://central.sonatype.com/namespace/io.github.capibr"><img src="https://img.shields.io/badge/maven%20central-io.github.capibr-C71A36?style=flat-square&logo=apachemaven" alt="Maven Central io.github.capibr"></a>
   <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-0E2A1B?style=flat-square" alt="Licença MIT"></a>
 </p>
 
@@ -88,10 +91,9 @@ E duas ferramentas em volta deles: a linha de comando
 [plugin do Faker](https://capibr.github.io/bibliotecas/faker) (`@capibr/faker` e
 `capibr/faker-provider`, em JavaScript e PHP).
 
-Tudo está em pré-lançamento: o código está pronto e testado no
-[capibr/br](https://github.com/capibr/br), e a primeira versão no npm, no Packagist, no PyPI e no
-Maven Central sai quando o conjunto estiver completo. Enquanto isso, as
-[ferramentas online](https://capibr.github.io/ferramentas/) rodam esse mesmo código no navegador.
+Todos estão publicados no npm, no Packagist, no PyPI e no Maven Central, na série 0.x: a API ainda
+pode mudar antes da versão 1.0. As [ferramentas online](https://capibr.github.io/ferramentas/)
+rodam esse mesmo código no navegador, sem instalar nada.
 
 ## O que vale para todas
 
@@ -116,6 +118,8 @@ Maven Central sai quando o conjunto estiver completo. Enquanto isso, as
 
 Achou uma regra desatualizada ou quer um documento novo? Abra uma issue no repositório da
 biblioteca ou leia o [guia de contribuição](https://github.com/capibr/br/blob/main/CONTRIBUTING.md).
+Para começar, as issues marcadas como
+[good first issue](https://github.com/capibr/br/labels/good%20first%20issue) são as mais simples.
 Falhas de segurança vão por um canal privado: veja a
 [política de segurança](https://github.com/capibr/br/blob/main/SECURITY.md).
 
